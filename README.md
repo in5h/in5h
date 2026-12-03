@@ -29,25 +29,41 @@ I enjoy turning technical ideas into practical tools, with an emphasis on securi
 | [**Filmception**](https://github.com/in5h/Filmception-Movie-Genre-Predictor) | Multi-label genre prediction and plot similarity using Random Forest, TF-IDF and NLP, with an interactive Python desktop interface. |
 | [**Shamir's Secret Sharing**](https://github.com/in5h/Shamir-s-Secret-Sharing-Interactive-GUI-Pygame-) | Interactive cryptography simulator demonstrating threshold secret sharing and reconstruction through Lagrange interpolation. Python and Pygame. |
 
-## Technical toolkit
+## Technical skills & toolkit
 
-**Development**
+Technologies and practical concepts explored across my development, cybersecurity, AI and design projects.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs)
-![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python)
-![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql)
-![Supabase](https://img.shields.io/badge/Supabase-24292f?style=flat-square&logo=supabase)
+### Programming & markup
 
-**Security & quality**
+JavaScript · TypeScript · Python · Java · PHP · SQL · 8086 Assembly · HTML5 · CSS3 · XML · JSON · Markdown
 
-Application security · API testing · Authentication · Security operations · QA testing · DevSecOps
+### Frontend & visualization
 
-**Design & delivery**
+React · Next.js · React Router · Tailwind CSS · shadcn/ui · Radix UI · Vite · Three.js · Leaflet · React Leaflet · Lucide · SVG · React Markdown · Remark GFM · TopoJSON · CSS animations · Responsive design · Context API · DOM APIs
 
-UI/UX · Visual communication · Git · CI/CD · Product prototyping
+### Backend, databases & APIs
+
+Node.js · Spring Boot · Spring Security · Spring Data JPA · Supabase · PostgreSQL · H2 · JDBC · REST APIs · JWT · JJWT · Row Level Security · Supabase Auth · Zod · Bucket4j · Ehcache · Lombok · Browser storage · PDF.js · Mammoth.js
+
+### AI, ML & data science
+
+LangChain · LangGraph · Deep Agents · Anthropic Claude · LangSmith (dependency) · Pandas · NumPy · Scikit-learn · Random Forest · TF-IDF · Cosine similarity · Multi-label classification · NLP · Matplotlib · Seaborn · Googletrans · gTTS
+
+### Cybersecurity & networking
+
+OWASP API Security Top 10 · API security testing · Authentication and authorization · Access control · Rate limiting · Input validation · Shamir secret sharing · Lagrange interpolation · Cisco Packet Tracer · IPv4 · VLSM · RIP v2 · OSPF · EIGRP · DHCP · NAT · ACLs · Route redistribution · Network segmentation · Connectivity troubleshooting
+
+### DevOps, testing & tooling
+
+Git · GitHub · Jenkins · CI/CD · Vercel · Maven · npm · ESLint · TypeScript compiler · PostCSS · Turbopack · Node test runner · Playwright · cURL · PowerShell · VS Code · Visual Studio · MASM615 · Unit testing · Smoke testing · Functional validation
+
+### Desktop & game development
+
+Tkinter · Pygame · Irvine library · Game-state management · Collision detection · Keyboard input · File handling · 2D rendering
+
+### Design & product development
+
+UI/UX · Visual communication · Product prototyping · Design systems · Brand identity · Accessibility · Interactive interfaces
 
 ## Current interests
 
