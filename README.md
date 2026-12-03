@@ -6,7 +6,7 @@
 
 Building secure, thoughtful digital experiences.
 
-[![Portfolio project — Nudge](https://img.shields.io/badge/Explore_Nudge-08798b?style=for-the-badge)](https://careertrack-pele.vercel.app/)
+[![Let's connect on LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/insharah-aman)
 [![GitHub](https://img.shields.io/badge/GitHub-in5h-24292f?style=for-the-badge&logo=github)](https://github.com/in5h)
 
 </div>
