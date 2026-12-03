@@ -1,1 +1,64 @@
+<div align="center">
 
+# Insharah Aman
+
+**Cybersecurity · Software Quality · Product Design**
+
+Building secure, thoughtful digital experiences.
+
+[![Portfolio project — Nudge](https://img.shields.io/badge/Explore_Nudge-08798b?style=for-the-badge)](https://careertrack-pele.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-in5h-24292f?style=for-the-badge&logo=github)](https://github.com/in5h)
+
+</div>
+
+## About
+
+My background brings together cybersecurity, software quality assurance, web development and visual design. I am particularly interested in IT audit, governance, risk and compliance (GRC), secure software development and usable security.
+
+I enjoy turning technical ideas into practical tools, with an emphasis on security, reliability and user experience.
+
+## Selected projects
+
+| Project | Focus |
+| :--- | :--- |
+| [**Nudge**](https://github.com/in5h/careertrack) · [Live app](https://careertrack-pele.vercel.app/) | Career management platform with application tracking, networking, resume analysis and a personal workspace. Built with Next.js and Supabase. |
+| [**OWASP API Security Lab**](https://github.com/in5h/OWASP-API-Vulnerable-Lab-Spring-Boot-JWT-) | API security learning environment using Spring Boot and JWT. |
+| [**Jenkins CI/CD**](https://github.com/in5h/Jenkins-CI-CD) | Continuous integration and delivery practice. |
+| [**Shamir's Secret Sharing**](https://github.com/in5h/Shamir-s-Secret-Sharing-Interactive-GUI-Pygame-) | Interactive visualization of a cryptographic secret-sharing scheme. |
+| [**Studio Saffron**](https://github.com/in5h/Studio-Saffron) | React-based workshop and event booking experience. |
+| [**Filmception**](https://github.com/in5h/Filmception-Movie-Genre-Predictor) | Movie genre prediction and applied machine learning. |
+
+## Technical toolkit
+
+**Development**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python)
+![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql)
+![Supabase](https://img.shields.io/badge/Supabase-24292f?style=flat-square&logo=supabase)
+
+**Security & quality**
+
+Application security · API testing · Authentication · Security operations · QA testing · DevSecOps
+
+**Design & delivery**
+
+UI/UX · Visual communication · Git · CI/CD · Product prototyping
+
+## Current interests
+
+- IT audit, security assurance and GRC
+- Human-centered cybersecurity and usable authentication
+- Secure development workflows and automation
+- Research collaborations at the intersection of security, AI and human-computer interaction
+
+---
+
+<div align="center">
+
+Open to professional networking, research collaborations and opportunities in security, QA and technology.
+
+</div>
